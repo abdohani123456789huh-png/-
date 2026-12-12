@@ -1,4 +1,4 @@
-const CACHE = 'dalil-al-muslim-v1';
+const CACHE = 'dalil-al-muslim-785ae2e61a6f';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', (event) => {
     event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
